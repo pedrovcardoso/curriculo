@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Pedro Henrique Vieira Cardoso</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+                background-color: white !important;
+            }
+
+            #pdf-wrapper {
+                padding: 0 !important;
+                margin: 0 !important;
+                gap: 0 !important;
+                display: block !important;
+                transform: scale(1) !important;
+            }
+
+            .page-container {
+                width: 210mm !important;
+                height: 297mm !important;
+                max-width: none !important;
+                box-shadow: none !important;
+                margin: 0 !important;
+                page-break-after: always;
+                page-break-inside: avoid;
+            }
+
+            .hide-on-print {
+                display: none !important;
+            }
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 4px;
+            width: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        #pdf-wrapper-container {
+            -webkit-overflow-scrolling: touch;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-slate-900 bg-slate-100 antialiased selection:bg-slate-300 print:bg-white">
+
+    <header
+        class="fixed top-4 sm:top-6 left-1/2 -translate-x-1/2 w-[95%] sm:w-[92%] max-w-6xl bg-white/80 backdrop-blur-xl border border-white/30 shadow-2xl rounded-[1.5rem] sm:rounded-[2rem] z-[60] px-6 sm:px-10 py-4 sm:py-6 flex justify-between items-center transition-all duration-500 hover:bg-white/95 hover:shadow-slate-200/50 opacity-0 -translate-y-10 print:hidden"
+        id="top-header">
+        <div class="flex flex-col">
+            <h1 class="font-semibold text-[14px] sm:text-[17px] text-slate-900 tracking-tight">Pedro Henrique Vieira Cardoso</h1>
+            <div class="hidden sm:flex text-[11px] uppercase tracking-widest text-slate-500 font-medium space-x-3 mt-1">
+                <a href="https://linkedin.com/in/pedrovcardoso" target="_blank"
+                    class="hover:text-blue-600 transition-colors">LinkedIn</a>
+                <span>&bull;</span>
+                <a href="https://github.com/pedrovcardoso" target="_blank"
+                    class="hover:text-slate-900 transition-colors">GitHub</a>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <div class="relative group">
+                <button
+                    class="flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-medium py-2 px-4 sm:py-2.5 sm:px-6 rounded-xl shadow-md transition-all duration-300 transform border border-slate-700 focus:outline-none">
+                    <svg class="w-4 h-4 text-slate-300 transition-colors" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                    </svg>
+                    <span class="tracking-wide">Baixar PDF</span>
+                </button>
+                <div
+                    class="absolute right-0 mt-2 w-56 bg-white border border-slate-200 rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-right z-50 overflow-hidden">
+                    <button onclick="printPDF('cv')"
+                        class="w-full text-left px-5 py-3 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 border-b border-slate-100 font-medium transition-colors">
+                        Apenas Currículo
+                    </button>
+                    <button onclick="printPDF('full')"
+                        class="w-full text-left px-5 py-3 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-900 font-medium transition-colors">
+                        Currículo + Portfólio
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="pdf-wrapper-container" class="w-full overflow-x-auto custom-scrollbar">
+        <div id="pdf-wrapper" class="pt-28 sm:pt-40 pb-24 flex flex-col gap-12 w-fit mx-auto px-4 sm:px-8 min-w-max sm:min-w-0">
+
+        <div id="page-curriculo"
+            class="page-container w-[210mm] h-[297mm] shrink-0 overflow-hidden bg-white shadow-xl px-14 pt-10 pb-12 relative print:shadow-none print:m-0">
+
+            <div
+                class="mb-6 text-left reveal-item opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                <h1 class="text-4xl font-light text-slate-900 tracking-tight mb-2">Pedro Henrique Vieira Cardoso</h1>
+                <div class="text-sm text-slate-500 flex flex-wrap gap-2 font-medium justify-start">
+                    <span>Belo Horizonte, MG</span>
+                    <span class="text-slate-300">|</span>
+                    <span>(31) 97123-1113</span>
+                    <span class="text-slate-300">|</span>
+                    <a href="mailto:pedrovieirapessoal@gmail.com"
+                        class="hover:text-slate-900 transition-colors">pedrovieirapessoal@gmail.com</a>
+                    <span class="text-slate-300">|</span>
+                    <a href="https://linkedin.com/in/pedrovcardoso" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 transition-colors">linkedin.com/in/pedrovcardoso</a>
+                </div>
+            </div>
+
+            <div class="mb-6 reveal-item opacity-0 translate-y-6 transition-all duration-700 ease-out delay-[100ms]">
+                <h2
+                    class="text-xs font-bold text-slate-800 uppercase tracking-widest border-b border-slate-200 mb-3 pb-2">
+                    Resumo Profissional</h2>
+                <p class="text-sm leading-relaxed text-justify text-slate-700">
+                    Estudante de Gestão Pública (UFMG - 7º período) com atuação em iniciativas de transformação digital,
+                    combinando dados, melhoria de processos e desenvolvimento de soluções para a administração pública.
+                    Experiência na construção de dashboards e indicadores, automação de rotinas e desenvolvimento de
+                    sistemas, apoiando o monitoramento gerencial e a tomada de decisão. Tenho interesse em projetos de
+                    BI e eficiência operacional, conectando visão de gestão pública a competências técnicas para
+                    modernização e aumento de eficiência e produtividade.
+                </p>
+            </div>
+
+            <div class="mb-5 reveal-item opacity-0 translate-y-6 transition-all duration-700 ease-out delay-[200ms]">
+                <h2
+                    class="text-xs font-bold text-slate-800 uppercase tracking-widest border-b border-slate-200 mb-3 pb-2">
+                    Experiência Profissional</h2>
+
+                <div class="mb-5">
+                    <div class="flex justify-between items-baseline mb-1">
+                        <h3 class="font-bold text-slate-900 text-base">Superintendência Central de Contadoria Geral -
+                            SEF-MG</h3>
+                        <span class="text-xs text-slate-500 font-medium">Ago 2025 - Atual</span>
+                    </div>
+                    <p class="text-sm font-semibold text-slate-700 mb-2">Assessor (MGS) - Setor de Dados</p>
+                    <ul class="list-disc ml-5 text-sm text-slate-700 space-y-1.5">
+                        <li>Atuação na Frente de Modernização do Tesouro (STEFAN), com foco em dados, automação e
+                            desenvolvimento de soluções.</li>
+                        <li>Desenvolvimento de dashboards interativos no Power BI.</li>
+                        <li>Modelagem e automação de processos de trabalho utilizando Power Automate (Desktop e Web).
+                        </li>
+                        <li>Projeto SOMA-MG: desenvolvimento do front-end com integração ao SEI e IA aplicada para
+                            apoiar análise, acompanhamento e monitoramento de processos.</li>
+                    </ul>
+                </div>
+
+                <div class="mb-4">
+                    <div class="flex justify-between items-baseline mb-1">
+                        <h3 class="font-bold text-slate-900 text-base">Gerência de Gestão de Pessoas - SMSA (Prefeitura
+                            de Belo Horizonte)</h3>
+                        <span class="text-xs text-slate-500 font-medium">Mar 2023 - Ago 2025</span>
+                    </div>
+                    <div class="text-sm font-semibold text-slate-700 mb-2 flex justify-between">
+                        Analista Adm II <span class="text-slate-500 font-normal text-xs">(Mai 2024 - Ago
+                            2025)</span> <span class="text-slate-300 mx-1">|</span>
+                        Analista Adm I <span class="text-slate-500 font-normal text-xs">(Jan 2024 - Abr 2024)</span> <span
+                            class="text-slate-300 mx-1">|</span>
+                        Estagiário <span class="text-slate-500 font-normal text-xs">(Mar 2023 - Dez 2023)</span>
+                    </div>
+                    <ul class="list-disc ml-5 text-sm text-slate-700 space-y-1.5">
+                        <li>Crescimento de estagiário a efetivo por impacto em dados e digitalização de RH.</li>
+                        <li>Dashboards e indicadores gerenciais para apoio à decisão.</li>
+                        <li>Planilhas avançadas e bases de acompanhamento para controle e padronização.</li>
+                        <li>Desenvolvimento de sistemas/sites e automação de processos.</li>
+                        <li>Gestão de demandas de concursos públicos e rotinas correlatas de RH.</li>
+                        <li>Portal DIEP: portal público para trabalhadores e gestores, com informações e solicitação de serviços.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div
+                class="grid grid-cols-2 gap-10 reveal-item opacity-0 translate-y-6 transition-all duration-700 ease-out delay-[300ms]">
+                <div>
+                    <h2
+                        class="text-xs font-bold text-slate-800 uppercase tracking-widest border-b border-slate-200 mb-4 pb-2">
+                        Competências Técnicas</h2>
+                    <ul class="text-sm text-slate-700 space-y-2">
+                        <li><span class="font-semibold text-slate-900">Análise de Dados:</span> Power BI (Avançado), R,
+                            SQL, Looker Studio.</li>
+                        <li><span class="font-semibold text-slate-900">Automação:</span> Power Automate Desktop, Google Apps Script e
+                            web scraping.</li>
+                        <li><span class="font-semibold text-slate-900">Desenvolvimento Web:</span> HTML, CSS,
+                            JavaScript,
+                            Next.js, React.</li>
+                        <li><span class="font-semibold text-slate-900">Gestão da Informação:</span> GitHub, GitLab,
+                            tratamento de bases de dados complexas.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2
+                        class="text-xs font-bold text-slate-800 uppercase tracking-widest border-b border-slate-200 mb-4 pb-2">
+                        Formação e Qualificação</h2>
+
+                    <div class="mb-4">
+                        <p class="text-sm font-semibold text-slate-900">Graduação em Gestão Pública (7º período)</p>
+                        <p class="text-sm text-slate-600">Universidade Federal de Minas Gerais (UFMG)</p>
+                    </div>
+                    <div class="mb-5">
+                        <p class="text-sm font-semibold text-slate-900">Ensino Médio</p>
+                        <p class="text-sm text-slate-600">Colégio Marista Dom Silvério (Conclusão: 2022)</p>
+                    </div>
+
+                    <p class="text-xs font-bold text-slate-800 uppercase tracking-wide mb-2">Cursos de Extensão</p>
+                    <ul class="text-sm text-slate-700 space-y-1.5 list-disc ml-4">
+                        <li>Power BI Fundamentals (64 horas) - Xperiun</li>
+                        <li>Desenvolvimento Web Completo - Udemy</li>
+                        <li>Microsoft Excel Avançado - Udemy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="html2pdf__page-break"></div>
+
+        <div id="page-portifolio"
+            class="page-container w-[210mm] h-[297mm] shrink-0 overflow-hidden bg-white shadow-xl px-14 pt-10 pb-12 relative flex flex-col print:shadow-none print:m-0">
+
+            <div
+                class="mb-6 border-b-2 border-slate-800 pb-2 inline-block reveal-item opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                <h1 class="text-2xl font-light text-slate-900 tracking-tight">Portfólio de Projetos e Soluções</h1>
+            </div>
+
+            <div class="mb-4 reveal-item opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                <h3
+                    class="text-xs font-bold text-slate-800 uppercase tracking-widest border-b border-slate-200 mb-2 pb-2">
+                    01. Sistemas Integrados</h3>
+                <div class="flex justify-between border-b border-slate-200 mb-2">
+                    <p class="text-xs text-slate-500 font-medium italic mb-2">Projetos apresentados no lançamento da Rede
+                        Automatiza-MG em dezembro de 2025.</p>
+                    <a href="https://youtu.be/Xh3uoT1WlRc?t=4837" target="_blank"
+                    class="text-xs font-semibold text-blue-600 mb-2 hover:text-blue-800 transition-colors print:hidden">
+                        Ver participação</a>
+                    </div>
+
+                <div class="mb-5 grid grid-cols-2 gap-4 items-center">
+                    <div>
+                        <h4 class="font-semibold text-slate-900 text-sm mb-1">SOMA-MG</h4>
+                        <p class="text-xs text-slate-700 leading-relaxed text-justify mb-3">Sistema integra dados de processos do sistema SEI e motores de 
+                            Inteligência Artificial, auxilia na gestão de demandas e redação de respostas técnicas destinadas ao TCE. Atuei no desenvolvimento do front-end, 
+                            construído em React e Next.js.</p>
+                        <div class="text-[13px] font-medium text-slate-700 space-x-3 mt-2 print:hidden">
+                            <a href="https://soma-stefania.vercel.app/login"  target="_blank"
+                                class="hover:text-slate-900 underline underline-offset-4 decoration-slate-300 transition-colors">Ambiente
+                                de Teste</a>
+                            <span class="text-slate-300">|</span>
+                            <a href="https://github.com/pedrovcardoso/soma-stefania" target="_blank"
+                                class="hover:text-slate-900 underline underline-offset-4 decoration-slate-300 transition-colors">GitHub</a>
+                        </div>
+                    </div>
+
+                    <div class="relative group h-40 bg-slate-50 border border-slate-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-all">
+                        <img src="assets/soma-mg.png" alt="Print SOMA-MG"
+                            class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105">
+                        
+                        <div class="absolute inset-0 bg-slate-900/10 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-3 backdrop-blur-[2px] print:hidden">
+                            <button onclick="openModal('SOMA-MG', 'assets/soma-mg.png', '#', '#')" title="Tela Cheia" class="p-2 bg-white/90 hover:bg-white text-slate-900 rounded-full shadow-lg transition-all hover:scale-105">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg>
+                            </button>
+                            <a href="https://soma-stefania.vercel.app/login" target="_blank" title="Acessar Ambiente" class="p-2 bg-white/90 hover:bg-white text-slate-900 rounded-full shadow-lg transition-all hover:scale-105">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-2">
+                    <h4 class="font-semibold text-slate-900 text-sm mb-1">Gestor Inteligente de Planos de Ação (GT)</h4>
+                    <p class="text-xs text-slate-700 leading-relaxed text-justify mb-2">Aplicação web (HTML/JS) para
+                        monitoramento de Grupos de Trabalho. Utiliza arquitetura serverless no backend
+                        através do Power Automate Cloud, processando os planos de ação e notificando atores de forma
+                        automatizada e passiva via integração com ferramentas institucionais.</p>
+                    <div class="text-[13px] font-medium text-slate-700 space-x-3 print:hidden">
+                        <a href="https://lepipe.org/portifolio/planos_acao" target="_blank"
+                            class="hover:text-slate-900 underline underline-offset-4 decoration-slate-300 transition-colors">Visualizar
+                            Interface</a>
+                        <span class="text-slate-300">|</span>
+                        <a href="https://github.com/pedrovcardoso/planos_acao" target="_blank"
+                            class="hover:text-slate-900 underline underline-offset-4 decoration-slate-300 transition-colors">
+                            GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 mb-4 reveal-item opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                <h3
+                    class="text-xs font-bold text-slate-800 uppercase tracking-widest border-b border-slate-200 mb-4 pb-2">
+                    02. Análise de Dados (BI)</h3>
+
+                <div class="grid grid-cols-2 gap-4 items-center">
+                    <div>
+                        <h4 class="font-semibold text-slate-900 text-sm mb-1">Dashboard Monitoramento SMSA</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-2">Painel gerencial de RH (provimentos,
+                            nomeações e posses). Dados atualizados periodicamente via Portal de Dados Abertos e
+                            extrações do Diário Oficial (DOM). Desenvolvido no Power BI.</p>
+                        <a href="https://app.powerbi.com/view?r=eyJrIjoiODBmMjE5MjYtY2YzMy00Y2Y4LTkzMmEtZTYzNGMyZDZjNDhiIiwidCI6IjVmNTVmNzFkLTg2OWUtNGQyMy05ZmNmLWRiZTc4MjE1ZTYyMCJ9" target="_blank"
+                            class="text-[12px] font-semibold text-slate-800 hover:text-slate-900 uppercase tracking-wide transition-colors print:hidden">Acessar
+                            Painel &#8594;</a>
+                    </div>
+                    <div class="relative group h-40 bg-slate-50 border border-slate-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-all">
+                        <img src="assets/dashboard-smsa.png" alt="Dashboard SMSA"
+                            class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105">
+                        
+                        <div class="absolute inset-0 bg-slate-900/10 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center gap-3 backdrop-blur-[2px] print:hidden">
+                            <button onclick="openModal('Dashboard SMSA', 'assets/dashboard-smsa.png', '#', '')" title="Tela Cheia" class="p-2 bg-white/90 hover:bg-white text-slate-900 rounded-full shadow-lg transition-all hover:scale-105">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"></path></svg>
+                            </button>
+                            <a href="https://app.powerbi.com/view?r=eyJrIjoiODBmMjE5MjYtY2YzMy00Y2Y4LTkzMmEtZTYzNGMyZDZjNDhiIiwidCI6IjVmNTVmNzFkLTg2OWUtNGQyMy05ZmNmLWRiZTc4MjE1ZTYyMCJ9" target="_blank" title="Acessar Painel" class="p-2 bg-white/90 hover:bg-white text-slate-900 rounded-full shadow-lg transition-all hover:scale-105">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 mb-4 reveal-item opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                <h3
+                    class="text-xs font-bold text-slate-800 uppercase tracking-widest border-b border-slate-200 mb-3 pb-2">
+                    03. Automação de Processos</h3>
+
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="font-semibold text-slate-900 text-sm mb-1">Pipeline de extração e notificação (Report de Mantis)</h4>
+                        <p class="text-xs text-slate-700 leading-relaxed text-justify">Rotina híbrida (Desktop e Cloud)
+                            que acessa o sistema Mantis (SDM de bugs da PRODABEL), extrai relatório e envia cargas (via
+                            Webhook) para a nuvem. O processo atualiza o dataset do Power BI e dispara alertas
+                            gerenciais automáticos para a equipe via e-mail. 
+                            <span class="print:hidden space-x-2">
+                                <a href="https://github.com/pedrovcardoso/rpa-report-mantis" target="_blank"
+                                    class="text-slate-900 font-medium hover:text-blue-600 underline underline-offset-2 transition-colors">GitHub</a>
+                                <span class="text-slate-500 mx-2">|</span>
+                                <button onclick="openVideoModal('Vídeo da Execução', 'assets/execucao.mp4')"
+                                    class="text-slate-900 font-medium hover:text-blue-600 underline underline-offset-2 transition-colors">Vídeo da execução</button>
+                            </span>
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-semibold text-slate-900 text-sm mb-1">Robô Operacional GRP (Assinatura em Lote)
+                        </h4>
+                        <p class="text-xs text-slate-700 leading-relaxed text-justify">Fluxo criado no Power Automate Desktop com manipulação de DOM no ambiente de homologação do GRP Minas para assinaturas documentais em massa, reduzindo cerca de 1h por dia de processamento manual de trabalhos na unidade.
+                            <a href="https://github.com/pedrovcardoso/pad-assinatura-tf" target="_blank"
+                                class="text-slate-900 font-medium hover:text-blue-600 underline underline-offset-2 ml-1 transition-colors print:hidden">GitHub</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="mt-6 pt-4 border-t border-slate-200 text-center reveal-item opacity-0 translate-y-6 transition-all duration-700 ease-out">
+                <p class="text-[11px] text-slate-500">
+                    <span class="font-medium">Observação:</span> Os painéis e sistemas deste portfólio
+                    utilizam exclusivamente dados fictícios (mockados) ou bases de domínio público (Portal de Dados
+                    Abertos e diários oficiais), garantindo total privacidade das informações.
+                </p>
+                <br>
+                <p class="text-[11px] text-slate-500 font-medium mt-1.5 hidden print:block italic">
+                    Para acessar os links de visualização dos projetos e repositórios, acesse: <span class="text-slate-900 underline">lepipe.org/curriculo</span>
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="video-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-900/40 backdrop-blur-sm opacity-0 transition-opacity duration-300 print:hidden">
+        <div class="modal-content bg-white rounded-2xl shadow-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden flex flex-col transform scale-95 opacity-0 transition-all duration-300">
+            <div class="p-4 border-b border-slate-100 flex justify-between items-center">
+                <h3 id="video-modal-title" class="font-bold text-slate-900 px-2 tracking-tight">Vídeo da Execução</h3>
+                <button onclick="closeVideoModal()" class="p-2 hover:bg-slate-100 rounded-full transition-colors text-slate-500 hover:text-slate-900 mb-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <div class="p-6 overflow-y-auto flex justify-center">
+                <video id="modal-video" controls class="w-full h-auto max-h-[70vh] rounded-xl shadow-sm border border-slate-100 block object-contain">
+                    <source src="" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <div id="project-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-900/40 backdrop-blur-sm opacity-0 transition-opacity duration-300 print:hidden">
+        <div class="modal-content bg-white rounded-2xl shadow-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden flex flex-col transform scale-95 opacity-0 transition-all duration-300">
+            <div class="p-4 border-b border-slate-100 flex justify-between items-center">
+                <h3 id="modal-title" class="font-bold text-slate-900 px-2 tracking-tight">Nome do Projeto</h3>
+                <button onclick="closeModal()" class="p-2 hover:bg-slate-100 rounded-full transition-colors text-slate-500 hover:text-slate-900 mb-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <div class="p-6 overflow-y-auto">
+                <img id="modal-image" src="" alt="" class="w-full h-auto rounded-xl shadow-sm mb-8 border border-slate-100 mx-auto block object-contain">
+                <div class="flex flex-wrap justify-center gap-4 mb-2">
+                    <a id="modal-demo-link" href="#" target="_blank" class="flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white px-8 py-3 rounded-xl font-medium transition-all hover:scale-105 shadow-md">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        Acessar Ambiente/Site
+                    </a>
+                    <a id="modal-github-link" href="#" target="_blank" class="flex items-center gap-2 bg-white border border-slate-200 hover:border-slate-300 text-slate-900 px-8 py-3 rounded-xl font-medium transition-all hover:scale-105 shadow-sm">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                        Ver Repositório GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+
+        window.scrollTo(0, 0);
+
+        document.addEventListener("DOMContentLoaded", () => {
+            setTimeout(() => {
+                const header = document.getElementById('top-header');
+                header.classList.remove('opacity-0', '-translate-y-10');
+                header.classList.add('opacity-100', 'translate-y-0');
+            }, 100);
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.remove('opacity-0', 'translate-y-6');
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            document.querySelectorAll('.reveal-item').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+
+        function openModal(title, image, demoUrl, githubUrl) {
+            const modal = document.getElementById('project-modal');
+            const modalContent = modal.querySelector('.modal-content');
+            document.getElementById('modal-title').innerText = title;
+            document.getElementById('modal-image').src = image;
+            document.getElementById('modal-demo-link').href = demoUrl;
+            
+            const githubLink = document.getElementById('modal-github-link');
+            if (githubUrl && githubUrl !== '#' && githubUrl !== '') {
+                githubLink.href = githubUrl;
+                githubLink.classList.remove('hidden');
+            } else {
+                githubLink.classList.add('hidden');
+            }
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => {
+                modal.classList.add('opacity-100');
+                modalContent.classList.add('scale-100', 'opacity-100');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('project-modal');
+            const modalContent = modal.querySelector('.modal-content');
+            modal.classList.remove('opacity-100');
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }, 300);
+        }
+
+        function openVideoModal(title, videoSrc) {
+            const modal = document.getElementById('video-modal');
+            const modalContent = modal.querySelector('.modal-content');
+            const videoElement = document.getElementById('modal-video');
+            
+            document.getElementById('video-modal-title').innerText = title;
+            videoElement.src = videoSrc;
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => {
+                modal.classList.add('opacity-100');
+                modalContent.classList.add('scale-100', 'opacity-100');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+            
+            videoElement.play();
+        }
+
+        function closeVideoModal() {
+            const modal = document.getElementById('video-modal');
+            const modalContent = modal.querySelector('.modal-content');
+            const videoElement = document.getElementById('modal-video');
+            
+            modal.classList.remove('opacity-100');
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+                videoElement.pause();
+                videoElement.currentTime = 0;
+            }, 300);
+        }
+
+        document.getElementById('project-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'project-modal') closeModal();
+        });
+
+        document.getElementById('video-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'video-modal') closeVideoModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeModal();
+                closeVideoModal();
+            }
+        });
+
+        function printPDF(type) {
+            const elements = document.querySelectorAll('.reveal-item');
+            elements.forEach(el => {
+                el.classList.remove('opacity-0', 'translate-y-6', 'transition-all', 'duration-700', 'delay-[100ms]', 'delay-[200ms]', 'delay-[300ms]');
+                el.classList.add('opacity-100', 'translate-y-0');
+            });
+
+            const pagePortifolio = document.getElementById('page-portifolio');
+            const pageBreak = document.querySelector('.html2pdf__page-break');
+
+            if (type === 'cv') {
+                pagePortifolio.classList.add('hide-on-print');
+                if (pageBreak) pageBreak.classList.add('hide-on-print');
+            } else {
+                pagePortifolio.classList.remove('hide-on-print');
+                if (pageBreak) pageBreak.classList.remove('hide-on-print');
+            }
+
+            setTimeout(() => {
+                window.print();
+            }, 300);
+        }
+
+        const wrapper = document.getElementById('pdf-wrapper');
+        const container = document.getElementById('pdf-wrapper-container');
+        let currentScale = 1;
+        let startDistance = 0;
+        let initialScale = 1;
+        let ticking = false;
+
+        container.addEventListener('touchstart', (e) => {
+            if (e.touches.length === 2) {
+                startDistance = Math.hypot(
+                    e.touches[0].pageX - e.touches[1].pageX,
+                    e.touches[0].pageY - e.touches[1].pageY
+                );
+                initialScale = currentScale || 1;
+                wrapper.style.transition = 'none';
+            }
+        });
+
+        container.addEventListener('touchmove', (e) => {
+            if (e.touches.length === 2) {
+                e.preventDefault();
+                
+                if (!ticking) {
+                    window.requestAnimationFrame(() => {
+                        const distance = Math.hypot(
+                            e.touches[0].pageX - e.touches[1].pageX,
+                            e.touches[0].pageY - e.touches[1].pageY
+                        );
+                        
+                        const delta = distance / startDistance;
+                        const minScale = container.clientWidth / wrapper.offsetWidth;
+                        
+                        currentScale = Math.max(initialScale * delta, minScale);
+                        currentScale = Math.min(currentScale, 3);
+                        
+                        wrapper.style.zoom = currentScale;
+                        
+                        const basePadding = window.innerWidth < 640 ? 112 : 160;
+                        wrapper.style.paddingTop = (basePadding / currentScale) + 'px';
+                        
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            }
+        }, { passive: false });
+
+        container.addEventListener('touchend', (e) => {
+            if (e.touches.length < 2) {
+                wrapper.style.transition = 'zoom 0.2s ease-out, padding-top 0.2s ease-out';
+            }
+        });
+
+    </script>
+</body>
+
+</html>
